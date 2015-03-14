@@ -5,7 +5,17 @@
 
 ##What to expect from the wiki
 This wiki is designed to be a forum where developers can collect and share ideas. This includes information such as:
-*
+* Documentation on building, packaging and maintaining the perfSONAR source code
+* Project planning for future perfSONAR releases
+* Managing testing and the release process
+* Notes from developer meeting
+* Best practices and style guidelines for writing code
+* Organizing developer support rotations
+* Proposing a new design or idea for the perfSONAR development team to consider
+* Sharing experience with a new tool or process that may not quite be ready for the production perfSONAR environment
+
+A lot of this information may only be of interest developers, but the hope is that by publishing all of the above on this public wiki, the perfSONAR development process will be as transparent as possible.
+
 
 ##What NOT to expect from the wiki
 This wiki is NOT a good resource for any of the following:
