@@ -148,7 +148,3 @@ This page contains a checklist of things to test, and questions to answer, befor
   * `_____` Does traceroute on the command line to a server (use one at Internet2 or ESnet) function as expected?
   * `_____` Does tracepath on the command line to a server (use one at Internet2 or ESnet) function as expected?
   * `_____` Does ping on the command line to a server (use one at Internet2 or ESnet) function as expected?
-
-## Last Updated
-
-$Id$
