@@ -21,7 +21,7 @@
 * [Build Instructions](https://github.com/perfsonar/docs/wiki/CentOS-Build-Instructions)
 * [Full DVD Build Instructions](https://github.com/perfsonar/docs/wiki/CentOS-Full-DVD-Build-Instructions)
 * [Updating the RPM Repository](https://github.com/perfsonar/docs/wiki/CentOS-RPM-Repository)
-* [Packaging External PERL Libraries](https://github.com/perfsonar/docs/wiki/CentOS-RPM-Perl)
+* [Packaging External PERL Libraries](https://github.com/perfsonar/docs/wiki/CentOS-External-PERL-Library-Packaging)
 * [Mock Overview](https://github.com/perfsonar/docs/wiki/CentOS-Mock-Overview)
 * [Mock Usage](https://github.com/perfsonar/docs/wiki/CentOS-Mock-Overview)
 
