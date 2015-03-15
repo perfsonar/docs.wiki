@@ -1,4 +1,4 @@
-## 2010 Activities
+## Meeting Notes 2010
 
   * [Video Conference for Dec 13, 2010](2010Activities#20101213Video.md)
   * [Video Conference for Nov 29, 2010](2010Activities#20101129Video.md)
