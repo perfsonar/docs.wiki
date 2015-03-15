@@ -26,5 +26,5 @@
 * [Mock Usage](https://github.com/perfsonar/docs/wiki/CentOS-Mock-Overview)
 
 ##Release Management
-* [Testing Checklist](https://github.com/perfsonar/docs/wiki/Testing-Checklist)
+* [Toolkit Testing Checklist](https://github.com/perfsonar/docs/wiki/Toolkit-Testing-Checklist)
 * [Web100 Kernel Release Procedure](https://github.com/perfsonar/docs/wiki/Web100-Kernel-Release-Procedure)
