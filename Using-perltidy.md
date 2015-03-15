@@ -36,7 +36,3 @@ The following is the perltidy file recommended for use in the perfSONAR-PS envir
 -wbb="% + - * / x != == >= <= =~ !~ < > | & >= < = **= += *= &= <<= && += -= /= |= >>= ||= .= %= ^= x="
         # Break before all operators
 ```
-
-## Last Updated
-
-$Id$
