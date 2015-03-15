@@ -103,7 +103,3 @@ rpmbuild -bb --with baseonly --without debuginfo --target=`uname -m` kernel.spec
 rpmbuild -bb --with firmware --without doc --target=noarch kernel.spec
 ```
     * Note: you may have to hit enter through a config thing (not sure why)
-
-## Last Modified
-
-$Id$
