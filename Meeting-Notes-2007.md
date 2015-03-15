@@ -1,4 +1,4 @@
-## 2007 Activities
+## Meeting Notes 2007
 
   * [Conference Call for December 17, 2007](2007Activities#20071217Call.md)
   * [Conference Call for December 03, 2007](2007Activities#20071203Call.md)
