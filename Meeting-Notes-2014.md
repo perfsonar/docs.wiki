@@ -1,4 +1,4 @@
-## 2014 Activities
+## Meeting Notes 2014
 
   * [January 6, 2014 Conference Call](2014Activities#20140106Video.md)
   * [January 13, 2014 Conference Call](2014Activities#20140113Video.md)
