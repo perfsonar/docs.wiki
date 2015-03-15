@@ -1,5 +1,3 @@
-﻿= BWCTL Protocol =
-
 ## Overview
 BWCTL has a protocol that is used to schedule a network measurement between two servers.
 
