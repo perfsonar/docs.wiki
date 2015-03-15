@@ -1,0 +1,673 @@
+# March 12, 2015 Conference Call **3:00PM UTC/GMT**/11:00AM EDT/8:00AM PDT/**4:00PM CET**
+
+  * Attendees: Andy, Eric, Brian, Dan, Michael, Ivana, Sowmya, Valentin, Luke, John H., Palo, Antoine, Shawn , Scott Chevalier, Soraya, Aaron, Szymon
+  * Apologies: Jason (at OIN)
+
+## Agenda Topics
+  * owamp as a service supporting tool (Ivana Golub)
+    * Action: Will continue discussion on email
+  * Project Planning
+    * Smartsheet: https://app.smartsheet.com/b/home?lx=KcuwC5QaC5XMBGBsBD6dqw
+  * 3.4.2
+
+
+## Notes
+  * owamp as a service supporting tool (Ivana Golub)
+    * Action: Will continue discussion on email
+  * Project Planning
+    * Smartsheet: https://app.smartsheet.com/b/home?lx=KcuwC5QaC5XMBGBsBD6dqw
+  * 3.4.2
+    * Central Management
+      * Puppet work progressing. Michael updated dates and fleshed-out tasks more.
+      * MeshConfig GUI moved this summer
+      * Esmond profiling moved back to next week
+    * AutoConfig
+      * hopefully done next week
+    * BWCTL
+      * need to update Release
+    * Debian on track
+    * sLS on track
+    * test Config on track
+      * Initial mesh up and running
+    * UI on track
+    * PS UI
+      * Announced 1.4.1 to mailing list
+    * $100 nodes on track
+    * Bundling
+      * working on endpoint bundle
+  * 3.4.2
+    * Closer on regular testing
+    * Full install DVD still not working
+    * Andy to update release notes with JSON::XS changes
+
+# March 5, 2015 Conference Call 4:00PM GMT/11:00AM EST/8:00AM PST/5:00PM CET
+
+  * Attendees: Andy, Brian, Dan, Michael, Soraya, Eric, Ivan, Antoine, Valentin, Sowmya, Aaron
+  * Apologies: Jason (on a plane), Szymon, Hakan
+
+## Agenda Topics
+  * Project Planning
+    * Smartsheet: https://app.smartsheet.com/b/home?lx=KcuwC5QaC5XMBGBsBD6dqw
+  * 3.4.2
+  * New UI
+  * Test mesh
+
+
+## Notes
+  * Project Planning
+    * Smartsheet: https://app.smartsheet.com/b/home?lx=KcuwC5QaC5XMBGBsBD6dqw
+    * Central Management
+      * starting up next week. End date has not changed yet. There are risks with the GUI and we have started using buffer time.
+    * Auto Config
+      * Hopefully finishing up next week
+    * BWCTL
+      * Pushing back alpha a few days
+    * Debian
+      * Released some test packages.
+    * LS Scalability
+      * Working on transitioning cache to production
+    * Build
+      * Have some hardware commitments, Dan setup mesh
+      * Ivan has some questions about restarts
+    * GUI
+      * Mock-up sent
+    * PS UI
+      * Will update Rade's contact info
+    * $100 nodes
+      * Progressing
+    * Bundling
+      * on track
+  * 3.4.2
+    * Debugging issue with regular testing. Hopeful getting close to a solution. May be related to owamp restarts
+  * Full DVD still giving problems
+  * New UI
+    * Range of topics covered from placement of services to how we do logins.
+    * Also some notes about how to better add some traceroute tools.
+
+# February 19, 2015 Conference Call 4:00PM GMT/11:00AM EST/8:00AM PST/5:00PM CET
+
+  * Attendees: John H., Aaron, Dan, Michael, Ivan, Hakan, Eric, Brian, Andy, Antoine
+  * Apologies: Jason (nothing to report)
+
+## Agenda Topics
+  * Project Planning
+  * 3.4.2
+
+## Notes
+  * Project Planning
+  * 3.4.2
+    * Full install still being problematic, don't need to hold-up RC tho
+    * Fixed a bunch of stuff
+      * Regular testing and mesh config yielding duplicate tests
+      * Added script to clean-up after regular testing
+      * Fixed auto-updates, call to post script during new install was mishandling parameters.
+      * Fixed fail2ban issue where it started sending emails
+      * Michael added errors to BWCTL graphs
+      * Andy testing NetInstall, if people give him go ahead by end of tomorrow, will do release Monday
+  * Test Mesh
+    * Will be testing Debian and CentOS together
+    * Will need mesh config, dashboard etc.
+    * Dan will have google doc up detailing test, and will work on getting existing nodes from IU and ESnet working
+    * Will add sLS maybe in a couple months, first step is to get mesh working
+
+# February 19 2015 pS Doc Conference Call, 12pm EST
+
+## Attendees
+
+```
+	Jason (ESnet)
+	Hans (NSRC)
+	John (Internet2)
+	Dale (NSRC)
+	Eric (Internet2)
+	Brian (ESnet)
+	Ben (GRNOC)
+	Trupti (GEANT)
+```
+
+## Agenda Topics
+
+```
+	Review current web presence (https://www.perfsonar.net/about/training-materials/ - Jason)
+	Review Roadmap (attached - Jason)
+	Calendar Project (John)
+	Additional Training Opportunities (All)
+	AOB
+```
+
+## Notes
+
+```
+	Dale will be at APAN/APRICOT.  Talking about perfSONAR a little bit in some sessions.  
+
+		John will talk about engineering and testbeds.  Meeting with SINET people.  
+
+	Review current web presence (https://www.perfsonar.net/about/training-materials/)
+
+		out there and live, Brian sent to community lists
+
+		eric comments - characterizing the audience is good - we can do that in the future too
+
+		brian - approachable overview?
+
+			see the top of the page
+
+		say something about the branding of the slides on the main page (e.g. not strip things)
+
+			creative commons licence, etc. (title page of the presentations)
+
+		creative commons adoption - run it by perfSONAR steering (don't involve legal) - https://creativecommons.org/licenses/
+
+			managers make a recommendation to adopt CCL
+
+	Review Roadmap (attached - Jason)
+
+		Review of the current one
+		
+		get it posted to the web
+
+			sub section of the current roadmap + link to the training area
+
+		Eric: to dale - let us know if things are missing (Hervey being out has hampered things - but that will get back soon)
+
+			Hans: bouncing around the idea of more analysis and understanding of the results (more theory than practice). People need to understand what they are seeing
+
+			'being able to explain a graph' - do it as a video, etc.
+
+		Eric: add a deck that wasn't presented, but available
+
+			TODO on what we would like see happen in a region/campus/country 'aftermath'  
+
+			review what is up there - there is something that is close.  
+
+		surveys - are we doing anyting to measure the effects of a workshop?
+
+			immediate + 6/months
+
+	Calendar Project (John)
+
+		John has a google calendar started (BtR site visits, things we talked about, OIN)
+
+			in his personal GMail account
+
+			people should send gmail accounts to john
+
+			public/private events, etc
+
+		can we embed that in the perfSONAR web site (CMS)
+
+	Additional Training Opportunities (All)
+
+
+
+
+		Feb 26/27, Atlanta GA, Southern Partnership in Advanced Networking Workshop 1: South Carolina and Georgia (Clemson CC-NIE)
+
+			John and Jason attending - will be using existing materials (beginner audience) but shortened to fit 4 hrs
+
+		KINBER Webinar (Mar 4) - Jason, will be more DMZ than perfSONAR
+
+		GPN Webinar (Mar 13) - Jason, perfSONAR topics
+
+		GEANT Events:
+
+			GN3+ Symposium (March?)
+
+				Roland - will use existing pS materials and maybe a demo
+
+			STF (March?)
+
+				Roland - will use existing pS materials and maybe a demo
+
+			Trupti will send a report to the list after the events on feedback.  
+
+		Mar 18/18, Pittsburg PA, OIN
+
+			Jason and others
+
+		Mar 24 ESCC, Berkeley CA
+
+			Brian will be talking about perfSONAR security only
+
+		May 26/27/28, Kansas City MO, OIN
+
+			Jason and others
+
+		TNC
+
+			Talk accepted on converged perfSONAR.  
+
+			Dale notes there are some extra slots at the event - working with organizers to do something on emerging regions
+
+		Deep Dive (Santa Cruz) - details emerging (June)
+
+			Jason + maybe John/Matt
+		
+		NSRC Events (summer)
+
+			Kenya
+
+			Phillipines
+
+		APAN (summer)
+
+			John was approached.  No details yet.
+
+			Dale: malasya - MYREN - associated training NSRC/pS thing (not clear yet)
+
+			challenging to do a '2 day' event at APAN.  Do want to consider leave behind though
+
+			Try to get the barriers to upgrading” from the locals - not important, no resources, lazy, etc,
+
+	AOB
+
+		poll for next call - apan is the next week and march is challenging
+
+		hervey will be back soon from recovery.  
+```
+
+## Actions
+
+```
+	Jason to talk with Andy about NAGIOS documentation
+
+	Jason to talk with configuration group about documentation
+
+	John to get access to a perfSONAR node from Internet2 so he can do demos
+
+	Jason to think about a policy document that goes with the responsibilities of running a dashboard
+
+
+	Everyone to send John gmail identities for google calendar sharing
+
+	Jason to find out about embedding a calendar in the CMS for perfSONAR
+
+	Jason to update and post roadmap to web site with corrections from today
+
+		Add in a ‘theory’ item
+
+	Jason to create a generic survey in Google Docs for use at events as well as a general QA doc that can be used by presenters.  
+
+	Brian and Eric to work on CC license adoption w/ perfSONAR Steering
+
+	Jason to update doc page to have a disclaimer about branding.  
+
+	Eric to review current regional slide deck to see if this fits the mark for his ‘aftermath’ thought. 
+
+	NSRC & IU International to determine why some NRENs haven’t upgraded to 3.3 yet.  If there is something the project can do to change the language in our notices, we can do that.  
+
+	All will self assign to the roadmap, or we will start assigning
+
+	Jason will start to fill in ‘notes’ and pacing instructions for slides.  
+```
+
+# February 12, 2015 Conference Call 4:00PM GMT/11:00AM EST/8:00AM PST/5:00PM CET
+
+  * Attendees: Brian, Sowmya, Roland, Hakan, Eric, Luke, Dan, Michael, Andy, Soraya, Ivan, Valentin
+  * Apologies: Jason (no updates to report, FWIW), Szymon, Rade (nothing new), Antoine
+
+## Agenda Topics
+  * Project Planning
+  * 3.4.2
+  * VM Discussion
+  * Small Node Poll results
+## Notes
+  * Project Planning
+    * Auto config started and on track.
+    * BWCTL on track
+    * MaDDash on track
+      * Andy will add option to list other links in menu
+    * Debian port - see antoine email
+    * LS scalability
+      * Sowmya ready for others to test, will send instructions
+      * Eric looking at IU managed sLS and Singapore node
+    * Build and Test system
+      * Toolkit now building, working on ISOs
+      * Have test platform commitments, proceeding with next steps
+    * New GUI
+      * Usability person lined-up, will start working with them
+    * $100 Nodes
+      * Survey complete. Discussion later.
+    * Bundling
+      * Sowmya has iptables and sysctl package
+  * 3.4.2
+    * Aaron, Dan, Andy all looking at full install issues. Will skip for rc if not ready by Tuesday.
+    * NTP servers is non-blocking issue
+  * VM Discussion
+    * Group agreed document a good start
+  * Small Node Poll results
+    * Many interesting results. People seem more interested in more slightly capable nodes.
+
+# February 5 2015 Conference Call 4:00PM GMT/11:00AM EST/8:00AM PST/5:00PM CET
+
+  * Attendees: Andy, Hakan, Brian, Valentin, Jason, Rade, Antoine, Sowmya, Aaron, Eric, Michael, Dan, Luke, Shawn, Ivan
+  * Apologies: Szymon
+
+## Agenda Topics
+  * Project Planning
+  * 3.4.2
+  * Running perfSONAR on a VM
+
+## Notes
+  * Project Planning
+    * General comment that projects slip by few days. So far end dates seem OK, but need to keep our eye on it.
+    * Action: Eric will contact Soraya about adding expected and actual finish dates or similar
+  * 3.4.2
+    * Pushed back a few remaining issues as they were non-critical
+    * We are ready to build, Andy will do that today and tomorrow
+    * Eric brought up question of whether we should make 3.4.2 known earlier. Group decided RC announcement serves that purpose, and we don't always know what will be in it until the end. May revisit in future.
+  * Running perfSONAR on a VM
+    * I2 trying to determine what subset of data is useful
+    * Lots of questions about what is safe to expose, what is useful to expose
+    * Antoine noted this also came up at last workshop. Another approach was to certify VM environments that run well.
+
+# February 5 2015 pS Doc Conference Call, 12pm EST
+
+## Attendees
+
+```
+	Trupti (GEANT)
+	Jason (ESnet)
+	John (Internet2)
+	Brian (ESnet)
+	Eric (Internet2)
+	Jen (Indiana)
+```
+
+## Agenda Topics
+
+```
+	0) Agenda Bash
+	1) Update on upcoming training sessions. (Even very tentative).
+	2) Update on development of training materials (roadmap).
+	3) Feedback from trainers on tools. (Any feature requests from recent training sessions?)
+	3) Strategic discussion on where we want to target training.
+```
+
+## Notes
+
+```
+	Who runs these meetings? TBD.  Eric will today, maybe jason later
+
+		Won't be an hour, won't be all the time
+
+		Purpose - talk about training events, so we can coordinate.  Talk about materials, so we can share
+
+	Preliminary comments:
+
+		Materials will live online: http://www.perfsonar.net/about/training-materials/
+
+		Existing set of training materials finished early Jan that included:
+
+			Basic to intermediate levels of instruction (hands on expected) in how to get things running
+
+			Use cases
+
+			regional collaboration
+		
+			maddash
+
+		Why aren't these up there now?  Two reasons:
+
+			1) need to make a content neutral (e.g. no event metadata) versions that incorporate some of the changes.  Consider these 'living' documents
+
+			2) need to carve out an area for past event materials (box/google folder?  just static links?  not sure yet)
+
+				After each event, the static (dead) documents life here until time stops
+
+		'Hiding' material vs deleting it
+
+			Some discussion on if events just take the basic set of slides - and then 'hide' things that are not needed.  
+
+			Some concern about if that would cause confusion.  Will research it.  
+
+	Lets talk events:
+
+		Feb 26/27, Atlanta GA, Southern Partnership in Advanced Networking Workshop 1: South Carolina and Georgia (Clemson CC-NIE)
+
+			John and Jason attending - will be using existing materials (beginner audience) but shortened to fit 4 hrs
+
+		Mar 18/18, Pittsburg PA, OIN
+
+			Jason and others
+
+			OIN likes using 'OIN' branded materials.  There are two ways we can address this:
+
+				1) make it so the conversion from pS to OIN is easy (not hard in PPT)
+
+				2) Get permission to just use perfSONAR branded materials from the overlords
+
+		Mar 24 ESCC, Berkeley CA
+
+			Brian will be talking about perfSONAR security only
+
+		May 26/27/28, Kansas City MO, OIN
+
+			Jason and others
+
+		GLIF?  Doesn't make much sense
+
+		I2GS?  Also hard to do this one due to the length of the event and not the right crowd
+
+		TERRENA?  Trupti didn't know what was planned, but can ask.
+		
+		NSRC Events (summer)
+
+			Kenya
+
+			Phillipines
+
+		APAN (summer)
+
+			John was approached.  No details yet
+
+		Tech X - If there is a tutorials track? Eric will ask 
+
+		BTR Events
+
+			John will send what he has planned
+
+		SC15 - want to avoid
+
+	Calendar?
+		Want to be careful with this - we need a public/private view
+
+			Public - for events that are confirmed
+
+			Private - for things that are not confirmed and/or closed off (OINs)
+
+		Jason envisions a google calander:
+
+			Integrate with the web site - we are all owners
+
+			We can add things as we need to, and make them 'private' so that the public view doesn't reveal the info
+
+		John will investigate
+
+	Topics that need materials still
+
+		NAGIOS (advanced and basic)
+
+			Need to also generate documentation for pS project as a part of this
+
+		Configuration managers (CFEngine, Puppet, etc)
+
+			Work with IU folks that are doing this for pS
+
+		perfSONAR-UI
+
+			EU side of house needs to work on this one
+
+		pS for different actors
+
+			viewpoint of a CIO, commercial entity, etc..  Talk about ROIs and all that other stuff that these parties care about.  
+
+	Timeline doc
+
+		Needs to be revised to add new people
+
+		Move the priority of actors things (immediate use)
+
+		assign people to other tasks
+
+		slip things in march/feb to later (busy couple of months)
+
+	Other things learned from previous 2 events:
+
+		Timing and pacing need to be worked on (especially for those that are not familiar)
+
+			add in bumpers to the slides to pause the action 
+
+		Notes for each slide - since not everyone is Jason
+
+		Each presenter needs access to a 'live' machine to do demos.  IU people can access IU machines, ditto for ESnet.  Internet2 folks don't have access to observatory anymore.  John needs to find a host he can log into to do demos.  
+
+	Feedback from attendees
+
+		How do we get feedback to the project?
+
+		Jason has taken notes, then transcribes them and sends to dev list (Release manager can yay/nay them)
+
+		We need a permanent survey mechaism - send to group immediately after each event and poke them once or twice for answers
+
+			Survey monkey?  IU/Internet2 have accounts - ESnet doesn't
+
+			Google docs are easy to manage too and may be prefered
+
+		John to investigate - then we can make general questions as a group
+
+	Jason @ Quilt
+
+		not a perfsonar talk - more about engagement
+
+		'what about setting up dashboards'
+
+			it will be mentioned, its not the focus though
+
+			not the right crowd to talk policy - that comes later
+```
+
+## Actions
+
+```
+	Jason to see how to handle OIN vs. pS materials
+
+	Eric to find out if there is a tutorial track at tech x
+
+	Jason to experiment with slide hiding and PDF output
+
+	Trupti to ask Roland/Domenico about TERRENA activities
+
+	John to send BTR events that are planned
+
+	John to investigate a google calendar for tracking
+
+	Jason to update timeline document
+
+	Jason to talk with Andy about NAGIOS documentation
+
+	Jason to talk with configuration group about documentation
+
+	John to get access to a perfSONAR node from Internet2 so he can do demos
+
+	John to investigate survey monkey
+
+	Jason to think about a policy document that goes with the responsibilities of running a dashboard
+```
+
+# January 29, 2015 Conference Call 4:00PM GMT/11:00AM EST/8:00AM PST/5:00PM CET
+
+  * Attendees: Andy, Ivan, Brian, Dan, Michael, Hakan, Szymon, Eric, Valentin
+  * Apologies: Roland (on the road, presenting perfSONAR to MD-VPN), Rade and Antoine (on the road, the same meeting as Roland), Aaron (Sick Day), Jason & John (@ perfSONAR Deep Dive)
+
+## Agenda Topics
+  * Project Planning
+  * 3.4.2
+  * Automation Discussion (Ivan)
+
+## Notes
+  * Project Planning
+    * Things mostly on track.
+    * Dan needs hardware commitments soon. Not currently a problem but may be in the future.
+    * Action: Michael working to identify usability group and will update timelines if needed
+    * Action: Andy will add MaDDash testing and release
+    * Acion; Sowmya will check packaging dates
+  * 3.4.2
+    * Action: Look at issue tracker and have stuff done by next week's call.
+  * Automation Discussion (Ivan)
+    * IU volunteered to host Nagios
+    * Internet2 and ESnet will provide some test hosts
+    * Lots of details to be worked out still, but broader picture coming together
+
+# January 22, 2015 Conference Call 4:00PM GMT/11:00AM EST/8:00AM PST/5:00PM CET
+
+  * Attendees: Aaron, Roland, Szymon, Antoine, Ivan, Rade, Sowmya, Valentin
+  * Apologies: Jason, Brian, Eric, Luke
+
+## Agenda Topics and Notes
+  * Project Planning
+    * MaDDash
+      * MaDDash 1.2 ready. Finished docs right before call.
+      * Moved dates back on last few items that don't affect MaDDash code 2 days (didn't account for MLK and some other interruptions)
+    * Debian
+      * Working on esmond, Andy will work with Valentin to get around issues
+    * Build System
+      * Ivan will give presentation next week on automation. See slides in email.
+    * UI re-design
+      * Dates are up-to-date
+    * pS UI
+      * Updated spreadsheet, sending 1.4 release announcement
+      * Working on esmond integration next
+    * $100 nodes
+      * Sent survey out
+  * 3.4.2 release?
+    * Group thinks its may be a good idea, lets hammer down details over next week and try with new build system.
+
+# January 15, 2015 Conference Call 4:00PM GMT/11:00AM EST/8:00AM PST/5:00PM CET
+
+  * Attendees: Eric, Soraya, Von, Dan, Michael, Luke, Aaron, Brian, Rade, Shawn, Syzmon, Antoine, John H.
+  * Apologies: Jason
+
+## Agenda Topics
+  * Security Assessment Discussion (Von Welch and Barton Miller)
+  * Project Planning
+
+## Notes
+  * Security Assessment Discussion (Von Welch and Barton Miller)
+    * Von on grant to help NSF on cybersecurity
+    * Large software development project, but want to minimize work required to keep secure and up-to-date for users
+  * Have standard software dev concerns, some of the "appliance" concerns are new ground
+  * If box gets compromised, people may not want to lose data
+  * Some deployments centrally managed and closely monitored by OSG
+  * Main goal is to keep security admins at end sites happy
+  * Next steps: Von will evaluate it and get back with suggestions. There might be multiple subprojects:
+    1. Software dev best practices
+    1. Keeping appliances safe
+    1. Walkthrough of vulnerability handling
+  * Project Planning
+    * Reviewed spreadsheet
+    * Aaron will fill out BWCTL
+    * Rade will fill-out PS UI
+    * Dan may push out some dates on hardware
+  * Stale node
+    * Can ask lookup service what versions are
+    * Would like to know how much a host is used potentially. Ideas included having bwctl report when a test is run to a central server or getting info on regular tests from MAs
+    * Andy complained about using the word "value" and trying to equate that with "staleness" or "how many tests are being run"
+  * MaDDash
+    * Eric shared that at I2 interested in a way to better visualize sparse meshes. Andy agrees that it would be a good thing to look at in 2.0
+
+# January 8, 2015 Conference Call 4:00PM GMT/11:00AM EST/8:00AM PST/5:00PM CET
+
+  * Attendees: Andy, Kurt, Roland, John, Ivan, Jason, Aaron, Brian, Joe B., Eric, Soraya, Luke, Dan, Michael, Sowmya
+  * Apologise: Szymon
+
+## Agenda Topics and Notes
+  * GN4 Multi-domain Monitoring Task
+  * Project Planning
+    * Reviewed road map
+    * Comments about some of biz model working
+    * Debian might be ready by 3.5
+    * Eric will add some wording about risks
+    * Some questions about 6mos cadence between 3.6 and 3.7 need to change
+    * Action: Project leads should update spreadsheet before weekly meetig. Soraya will setup reminder.
+  * TBD
