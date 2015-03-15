@@ -1,5 +1,6 @@
 ##Project Planning
 * [3.5 Project Plan](https://github.com/perfsonar/docs/wiki/3.5-Project-Plan)
+* [Next Developer Meeting Agenda](https://github.com/perfsonar/docs/wiki/3.5-Project-Plan)
 
 ##Support Rotation
 * [Current Support Schedule](https://github.com/perfsonar/docs/wiki/Support-Schedule)
@@ -12,3 +13,5 @@
 * [Coding Guidelines](https://github.com/perfsonar/docs/wiki/Coding-Guidlines)
 
 ##Release Management
+* [Testing Checklist](https://github.com/perfsonar/docs/wiki/Testing-Checklist)
+* [Web100 Kernel Release Procedure](https://github.com/perfsonar/docs/wiki/Web100-Kernel-Release-Procedure)
