@@ -10,7 +10,17 @@
 * [Coding Guidelines](https://github.com/perfsonar/docs/wiki/Coding-Guidlines)
 
 ##Building and Packaging 
-* [Coding Guidelines](https://github.com/perfsonar/docs/wiki/Coding-Guidlines)
+###Debian
+* [Packaging Guidelines](https://github.com/perfsonar/docs/wiki/Debian-Packaging)
+* [Build Instructions](https://github.com/perfsonar/docs/wiki/Debian-Build)
+###CentOS
+* [Packaging Guidelines](https://github.com/perfsonar/docs/wiki/CentOS-Packaging)
+* [Build Instructions](https://github.com/perfsonar/docs/wiki/CentOS-Build)
+* [Full DVD Build Instructions](https://github.com/perfsonar/docs/wiki/CentOS-FullDVD-Build)
+* [Updating the RPM Repository](https://github.com/perfsonar/docs/wiki/CentOS-RPM-Repository)
+* [Packaging External PERL Libraries](https://github.com/perfsonar/docs/wiki/CentOS-RPM-Perl)
+* [Mock Overview](https://github.com/perfsonar/docs/wiki/CentOS-Mock-Overview)
+* [Mock Usage](https://github.com/perfsonar/docs/wiki/CentOS-Mock-Overview)
 
 ##Release Management
 * [Testing Checklist](https://github.com/perfsonar/docs/wiki/Testing-Checklist)
