@@ -1,4 +1,4 @@
-## 2008 Activities
+## Meeting Notes 2008
 
   * [Video Conference for December 18, 2008](2008Activities#20081218Video.md)
   * [Video Conference Issue: Release Mgmt for December 11, 2008](2008Activities#20081211Video.md)
