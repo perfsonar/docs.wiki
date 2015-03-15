@@ -472,7 +472,3 @@ generation if possible.  See also [ReleaseManagement#Testing](ReleaseManagement#
 ## SVN Guidelines
 
 Branches should be created for development efforts that could take multiple days, may be disruptive, or if the submission needs be reviewed by others. Small fixes can be done directly in trunk, but should be well tested before being checked in. Q/A should take place when moving code from trunk to a release branch.
-
-## Last Updated
-
-$Id$
