@@ -1,4 +1,4 @@
-## 2009 Activities
+## Meeting Notes 2009
 
   * [Video Conference for December 14, 2009](2009Activities#20091214Video.md)
   * [Video Conference for November 30, 2009](2009Activities#20091130Video.md)
@@ -528,12 +528,67 @@ _**Dan**_ asks about testing in the framework(s).  _**Jason**_ points out work t
 _**Dan**_ asks about what the expected request/response structure is in pS.  _**Jason**_ responds that its all related to the original service (the RRDMA) in that there is some paritally constructed md element that drives the interaction, that is matched to the backend, and then things happen w/ regards to what the message type may be.  The LS is a special case (e.g. xpath/xquery).  Dan sends along examples he worked on:
 
 ```
-## Schema for binary range queries## Author: Dan Gunter <dkgunter@lbl.gov># Created: 8/30/2009#default namespace = "http://acs.lbl.gov/~dang/brq/"start = queryquery = element brq { ns*, expr }# namespacens = element ns {   attribute prefix { xsd:QName },   attribute value { xsd:token }}# expressionexpr = element expr {   ( attribute op { "and" | "or" }, expr, expr ) |   ( attribute op { "not" }, expr ) |   leaf}leaf =   ( attribute op { "cmp" }, leaf_content )leaf_content = ( rel, var, const )# comparison relational operators (rel)rel = rel_eq | rel_range | rel_rerel_eq = attribute rel { "=" | "!=" }rel_range = attribute rel { "<" | "<=" | ">" | ">=" }rel_re = attribute rel { "=~" }text_rel = ( rel_eq | rel_re )num_rel = ( rel_eq | rel_range )# variablevar = attribute var { text }# constconst = attribute const { text }num_const = attribute const { xsd:decimal }```
+#
+# Schema for binary range queries
+#
+# Author: Dan Gunter <dkgunter@lbl.gov>
+# Created: 8/30/2009
+#
+default namespace = "http://acs.lbl.gov/~dang/brq/"
+
+start = query
+
+query = element brq { ns*, expr }
+# namespace
+ns = element ns {
+   attribute prefix { xsd:QName },
+   attribute value { xsd:token }
+}
+# expression
+expr = element expr {
+   ( attribute op { "and" | "or" }, expr, expr ) |
+   ( attribute op { "not" }, expr ) |
+   leaf
+}
+leaf =
+   ( attribute op { "cmp" }, leaf_content )
+leaf_content = ( rel, var, const )
+# comparison relational operators (rel)
+rel = rel_eq | rel_range | rel_re
+rel_eq = attribute rel { "=" | "!=" }
+rel_range = attribute rel { "<" | "<=" | ">" | ">=" }
+rel_re = attribute rel { "=~" }
+text_rel = ( rel_eq | rel_re )
+num_rel = ( rel_eq | rel_range )
+# variable
+var = attribute var { text }
+# const
+const = attribute const { text }
+num_const = attribute const { xsd:decimal }
+```
 
 and
 
 ```
-## Example derived binary range query schema that restricts# the elements to 'foo', which is text, and 'bar',# which is numeric.## Author: Dan Gunter <dkgunter@lbl.gov># Created: 8/30/2009#include "binary_range_query.rnc" {   leaf_content = (      ( text_rel, foo_var, const ) |      ( num_rel, bar_var, num_const )   )}foo_var = attribute var { "foo" }bar_var = attribute var { "bar" }```
+#
+# Example derived binary range query schema that restricts
+# the elements to 'foo', which is text, and 'bar',
+# which is numeric.
+#
+# Author: Dan Gunter <dkgunter@lbl.gov>
+# Created: 8/30/2009
+#
+
+include "binary_range_query.rnc" {
+   leaf_content = (
+      ( text_rel, foo_var, const ) |
+      ( num_rel, bar_var, num_const )
+   )
+}
+
+foo_var = attribute var { "foo" }
+bar_var = attribute var { "bar" }
+```
 
 _**Jason**_ thinks these are good examples of what a query/request could be. _**Dan/Monte**_ will refine more.
 
@@ -1176,7 +1231,12 @@ It is critical that you send a note to Jason (zurawski at internet2 dot edu) if 
 Post Spring Member Meeting 2009, Washington, DC
 
 ```
-1150 18th Street, NWSuite 1020Washington, DC 20036Phone: (202) 872-9119Fax: (202) 872-6648 ```
+1150 18th Street, NW
+Suite 1020
+Washington, DC 20036
+Phone: (202) 872-9119
+Fax: (202) 872-6648 
+```
 
 #### When
 
@@ -1270,7 +1330,10 @@ Some compiled local information from a _semi-local_.  Will add more over time, r
 Located in the _Golden Triangle_ neighborhood, borders Dupont/Scott Circle and George Washington University.  Not known for great food or restaurants (walk somewhere north or east for the good stuff).  Office Address:
 
 ```
-1150 18th Street, NWSuite 1020Washington, DC 20036```
+1150 18th Street, NW
+Suite 1020
+Washington, DC 20036
+```
 
 This is between _**L**_ and _**M**_ streets on _**18th**_ (left side of street when facing North, white building between 2 parking garages).  The office is on the 10th floor (see the lobby attendant when entering).
 
@@ -1314,7 +1377,10 @@ Taxis are also common, note some are _un-licensed_ and no longer follow the _zon
 We recommend staying at the [Crystal Gateway Marriott](http://cwp.marriott.com/wasgw/internettwo09/) when attending these meetings. (Everyone attending the SMM will already be there, so this is where most people will already be staying.) This hotel offers a competitive rate compared to hotels in the DC business district.  The information page is [here](http://cwp.marriott.com/wasgw/internettwo09/).  The hotel address is:
 
 ```
-Crystal Gateway Marriott1700 Jefferson Davis HighwayArlington, Virginia 22202 ```
+Crystal Gateway Marriott
+1700 Jefferson Davis Highway
+Arlington, Virginia 22202 
+```
 
 From the hotel we will take the [Blue Line](20090429Meet#DC_Office.md) in the morning to get to the office.  Note it may take about a half hour and trains will be crowded in the morning.
 
@@ -1324,89 +1390,139 @@ There are several other hotels available within walking distance of the DC offic
 
 [The Quincy Hotel](http://www.thequincy.com/) - $169 (on the Quincy Web Site)
 ```
-Phone: 202-223-4320 or 1-800-424-2970Fax: 202-293-49771823 L Street NW (around the corner from the office - between 18th and 19th Streets)Washington, DC 20036```
+Phone: 202-223-4320 or 1-800-424-2970
+Fax: 202-293-4977
+1823 L Street NW (around the corner from the office - between 18th and 19th Streets)
+Washington, DC 20036
+```
 
 [Holiday Inn Central](http://www.ichotelsgroup.com/h/d/hi/1/en/hd/wasct?irs=null) - $189 (on the Holiday Inn Web Site)
 ```
-Phone: 202-483-2000 or 1-800-248-0016Fax: 202-797-10781501 Rhode Island Avenue NW (off of Scott Circle)Washington, DC 20036```
+Phone: 202-483-2000 or 1-800-248-0016
+Fax: 202-797-1078
+1501 Rhode Island Avenue NW (off of Scott Circle)
+Washington, DC 20036
+```
 
 [Crowne Plaza Hamilton](http://www.hamiltonhoteldc.com/index.html) - $144
 ```
-Phone: 202-682-0111Fax: 202-682-9525 14th and K Street, NW, Washington, DC 20005 USA```
+Phone: 202-682-0111
+Fax: 202-682-9525 
+14th and K Street, NW, 
+Washington, DC 20005 USA
+```
 
 [Four Points by Sheraton](http://www.starwoodhotels.com/fourpoints/property/overview/index.html?propertyID=1237) - $148
 ```
-Phone: 202-289-7600201 K Street N.W. Washington, DC 20005```
+Phone: 202-289-7600
+201 K Street N.W. 
+Washington, DC 20005
+```
 
 [Renaissance on M Street](http://www.marriott.com/hotels/travel/wasrw-renaissance-m-street-hotel) - $159
 ```
-Phone: 202-775-0800Fax: 202-331-94911143 New Hampshire Avenue NWWashington, District Of Columbia 20037 USA```
+Phone: 202-775-0800
+Fax: 202-331-9491
+1143 New Hampshire Avenue NW
+Washington, District Of Columbia 20037 USA
+```
 
 [Westin Hotel](http://www.starwoodhotels.com/westin/property/overview/index.html?propertyID=1761) - $179
 ```
-Phone: 202-429-17001400 M Street NWWashington, DC 20005```
+Phone: 202-429-1700
+1400 M Street NW
+Washington, DC 20005
+```
 
 ##### Restaurants
 
 Caribou Coffee‎
 ```
-1800 M St (Corner of 18th and M - close to office)```
+1800 M St (Corner of 18th and M - close to office)
+```
 
 Starbucks
 ```
-1734 L St NW (On L between 18th and 17th - close to the office)```
+1734 L St NW (On L between 18th and 17th - close to the office)
+```
 
 [McCormick and Schmick](http://www.mccormickandschmick.com/main.cfm?action=location&element=initial&locID=38) - Seafood
 ```
-Phone: 202-861-22331625 K Street NW ( K Street between 16th and 17th street)```
+Phone: 202-861-2233
+1625 K Street NW ( K Street between 16th and 17th street)
+```
 
 [Daily Grill](http://www.dailygrill.com/dg18thandm.html) - American
 ```
-Phone - 202-822-52821200 18th Street NW (M Street and 18th street)```
+Phone - 202-822-5282
+1200 18th Street NW (M Street and 18th street)
+```
 
 [Georgia Brown](http://www.gbrowns.com) - Low Country Southern
 ```
-Phone - 202-393-4499950 15th Street NW (corner of 15 th and K Street)```
+Phone - 202-393-4499
+950 15th Street NW (corner of 15 th and K Street)
+```
 
 [DC Coas](http://www.dccoast.com) - Seafood
 ```
-Phone - 202-216-59881401 K Street (corner of 14 th and K Street)```
+Phone - 202-216-5988
+1401 K Street (corner of 14 th and K Street)
+```
 
 [Vidalia](http://www.bistrobis.com/vidalia/index.asp) - Southern
 ```
-Phone- 202-659-19901990 M Street NW (bet. 19th and 20th streets)```
+Phone- 202-659-1990
+1990 M Street NW (bet. 19th and 20th streets)
+```
 
 [Penang](http://www.penangusa.com/location_dc.html) - Malaysian
 ```
-Phone - 202-822-87701837 M Street NW (corner of M and 19 th Street)```
+Phone - 202-822-8770
+1837 M Street NW (corner of M and 19 th Street)
+```
 
 [Spezie](http://www.spezie.com) - Modern Italian
 ```
-Phone - 202-467-07771736 L Street NW (between 18th Street and Connecticut Avenue )```
+Phone - 202-467-0777
+1736 L Street NW (between 18th Street and Connecticut Avenue )
+```
 
 [Fin](http://www.fin-dc.com) - Modern American Seafood
 ```
-Phone - 202-530-44301200 19th Street NW (between M and N Streets)```
+Phone - 202-530-4430
+1200 19th Street NW (between M and N Streets)
+```
 
 [Smith and Wollensky](http://www.smithandwollensky.com/Washington.asp) - Steakhouse
 ```
-Phone - 202-466-11001112 19th Street NW (between L and M Streets)```
+Phone - 202-466-1100
+1112 19th Street NW (between L and M Streets)
+```
 
 [Legal Seafood](http://www.legalseafoods.com/index.cfm/ac/locations_detail/id/24) - Seafood
 ```
-Phone: 202-496-11112020 K Street NW (between 20th and 21st Streets)```
+Phone: 202-496-1111
+2020 K Street NW (between 20th and 21st Streets)
+```
 
 [Mackeys Public House](http://www.mackeyspub.com/homedc.html) - Irish Pub
 ```
-Phone 202-331-76671823 L Street NW```
+Phone 202-331-7667
+1823 L Street NW
+```
 
 [Mai Thai](http://www.maithai.us/index.html) - Thai
 ```
-Phone: 202-452-68701200 19th Street. N.W.```
+Phone: 202-452-6870
+1200 19th Street. N.W.
+```
 
 [Thai Phoon Restaurant](http://www.thaiphoon.com/dc/home.html) - Thai
 ```
-Phone: 202-667-35052011 S Street, N.W. (Past Dupont Circle)```
+Phone: 202-667-3505
+2011 S Street, N.W. (Past Dupont Circle)
+```
 
 
 ### 20090420Video
