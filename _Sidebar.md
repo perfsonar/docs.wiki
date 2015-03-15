@@ -9,7 +9,7 @@
 
 ##Writing Code
 * [Getting Source Code](https://github.com/perfsonar/docs/wiki/Getting-Source-Code)
-* [Coding Guidelines](https://github.com/perfsonar/docs/wiki/Coding-Guidlines)
+* [Coding Guidelines](https://github.com/perfsonar/docs/wiki/Coding-Guidelines)
 
 ##Building and Packaging 
 ###Debian
@@ -18,7 +18,7 @@
 
 ###CentOS
 * [Packaging Guidelines](https://github.com/perfsonar/docs/wiki/CentOS-Packaging)
-* [Build Instructions](https://github.com/perfsonar/docs/wiki/CentOS-Build)
+* [Build Instructions](https://github.com/perfsonar/docs/wiki/CentOS-Build-Instructions)
 * [Full DVD Build Instructions](https://github.com/perfsonar/docs/wiki/CentOS-FullDVD-Build)
 * [Updating the RPM Repository](https://github.com/perfsonar/docs/wiki/CentOS-RPM-Repository)
 * [Packaging External PERL Libraries](https://github.com/perfsonar/docs/wiki/CentOS-RPM-Perl)
