@@ -1,7 +1,3 @@
-﻿#summary Description of the BWCTL 2.0 Protocol
-
-
-
 # BWCTL 2.0 Protocol
 
 ## Overview
