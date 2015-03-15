@@ -1,6 +1,3 @@
-﻿#summary Information for building various components of the Toolkit
-
-
 
 ## Introduction
 
