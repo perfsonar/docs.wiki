@@ -3,6 +3,7 @@
 ##Project Planning
 * [3.5 Project Plan](https://github.com/perfsonar/docs/wiki/3.5-Project-Plan)
 * [Weekly Meeting Agenda](https://github.com/perfsonar/docs/wiki/Weekly-Developer-Meeting-Agenda)
+* [Latest Meeting Notes](https://github.com/perfsonar/docs/wiki/Meeting-Notes-2015)
 
 ##Support Rotation
 * [Current Support Schedule](https://github.com/perfsonar/docs/wiki/Support-Schedule)
