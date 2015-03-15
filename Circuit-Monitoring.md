@@ -504,8 +504,3 @@ Initially, it would only work with predefined physical hardware that is always b
 ### Step 6
 
 The agent and monitoring software so that the agent could signal the monitoring software to start collecting information about a given circuit's virtual links. It would then make a circuit descriptor consisting of these virtual links.
-
-## Last Updated
-
-$Id$
-
