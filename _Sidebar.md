@@ -13,11 +13,11 @@
 
 ##Building and Packaging 
 ###Debian
-* [Packaging Guidelines](https://github.com/perfsonar/docs/wiki/Debian-Packaging)
-* [Build Instructions](https://github.com/perfsonar/docs/wiki/Debian-Build)
+* [Packaging Guidelines](https://github.com/perfsonar/docs/wiki/Debian-Packaging-Guidelines)
+* [Build Instructions](https://github.com/perfsonar/docs/wiki/Debian-Build-Instructions)
 
 ###CentOS
-* [Packaging Guidelines](https://github.com/perfsonar/docs/wiki/CentOS-Packaging)
+* [Packaging Guidelines](https://github.com/perfsonar/docs/wiki/CentOS-Packaging-Guidelines)
 * [Build Instructions](https://github.com/perfsonar/docs/wiki/CentOS-Build-Instructions)
 * [Full DVD Build Instructions](https://github.com/perfsonar/docs/wiki/CentOS-FullDVD-Build)
 * [Updating the RPM Repository](https://github.com/perfsonar/docs/wiki/CentOS-RPM-Repository)
