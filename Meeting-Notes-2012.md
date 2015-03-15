@@ -1,4 +1,4 @@
-## 2012 Activities
+## Meeting Notes 2012
 
   * [January 9, 2012 Conference Call](2012Activities#20120109Video.md)
   * [January 30, 2012 Conference Call](2012Activities#20120130Video.md)
