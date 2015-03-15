@@ -1,5 +1,3 @@
-﻿#summary Information on using Revisor to build installation DVDs for the perfSONAR Toolkit
-
 ## Introduction
 
 This page contains information about using Revisor to build installation DVDs
@@ -95,7 +93,3 @@ The easiest way to modify the patch kickstart is to do the following:
   1. Run 'patch -p0 -i centos6-fullinstall.patch'
   1. Edit centos6-base.cfg, and make any needed changes
   1. Run "diff -u centos6-base.cfg.orig centos6-base.cfg"
-
-## Last Updated
-
-$Id$
