@@ -244,7 +244,3 @@ It would be good to include a list of steps that would need to be taken to allow
 ## Packaging Dependencies
 
 There is a [page of instructions](RPMPackagingOtherSofwareCookBook.md) devoted to packaging the myriad bits of software on which a service might depend.
-
-## Last Updated
-
-$Id$
