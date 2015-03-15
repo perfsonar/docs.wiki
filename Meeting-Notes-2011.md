@@ -1,4 +1,4 @@
-## 2011 Activities
+## Meeting Notes 2011
 
   * [Jan 10, 2011 Conference Call](2011Activities#20110110Video.md)
   * [Jan 21 2011 Conference Call](2011Activities#20110121Video.md)
