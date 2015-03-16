@@ -76,7 +76,7 @@ There are 4 separate elements involved in describing circuits:
   * _**Circuit Descriptor**_: The circuit descriptor is a high-level description of the end-to-end circuit itself, including things like the bandwidth, source, destination, and any other information specific to the end-to-end circuit. The circuit descriptor contains an ordered list of segment identifiers for the domain domain-specific segments that comprise the end-to-end circuit.
   * _**Segment Descriptor**_: The segment descriptor provides the domain-specific aspects of the reservation. This can include things like bandwidth, ingress point, egress point and any other information specific to that segment of the circuit.
 
-![http://perfsonar-ps.googlecode.com/svn/wiki/CircuitMonitoring/circuit_descriptor.png](http://perfsonar-ps.googlecode.com/svn/wiki/CircuitMonitoring/circuit_descriptor.png)
+[[CircuitMonitoring/circuit_descriptor.png]]
 
 The separation of elements is key to the architecture. It permits clients to find relevant information about the circuits while enabling domains to retain control over the information that clients can receive.
 
@@ -124,7 +124,7 @@ To ease client development, domains must make some metrics available such that c
 
 #### Circuit Provisioning Time
 
-![http://perfsonar-ps.googlecode.com/svn/wiki/CircuitMonitoring/circuit_provisioning_interactions.png](http://perfsonar-ps.googlecode.com/svn/wiki/CircuitMonitoring/circuit_provisioning_interactions.png)
+[[CircuitMonitoring/circuit_provisioning_interactions.png]]
 
   1. The Circuit Provisioning Service contacts the various routers and switches and sets up the new circuit
   1. The Circuit Provisioning Service contacts the circuit monitoring agent, and informs it about the new circuit, including the internal path and other circuit metadata.
@@ -135,14 +135,14 @@ To ease client development, domains must make some metrics available such that c
   1. The Measurement Archives tell the Lookup Service about the measurement data they can make available.
 
 #### Circuit Monitoring
-![http://perfsonar-ps.googlecode.com/svn/wiki/CircuitMonitoring/circuit_monitoring_interactions.png](http://perfsonar-ps.googlecode.com/svn/wiki/CircuitMonitoring/circuit_monitoring_interactions.png)
+[[CircuitMonitoring/circuit_monitoring_interactions.png]]
 
   1. The Measurement Collector queries the routers and switches for circuit statistics
   1. The Measurement Collector stores the results into the Measurement Archive
   1. The Measurement Archive tells the Lookup Service about the measurement data it has.
 
 #### Client Querying
-![http://perfsonar-ps.googlecode.com/svn/wiki/CircuitMonitoring/client_interactions.png](http://perfsonar-ps.googlecode.com/svn/wiki/CircuitMonitoring/client_interactions.png)
+[[CircuitMonitoring/client_interactions.png]]
 
   1. The client uses the circuit identifier, and asks the Lookup Service where it can find the circuit descriptor. The Lookup Service directs the client to the Topology Service.
   1. The client contacts the Topology Service and retrieves the circuit descriptor.
