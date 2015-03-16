@@ -29,7 +29,7 @@ We could present this distribution in its summary form in a table as follows:
 
 Alternatively we could present this data graphically as a histogram:
 
-![http://perfsonar-ps.googlecode.com/svn/wiki/OWAMPDataSummarization/histo_example.png](http://perfsonar-ps.googlecode.com/svn/wiki/OWAMPDataSummarization/histo_example.png)
+[[OWAMPDataSummarization/histo_example.png]]
 
 perfSONAR returns this as XML which would like the following:
 ```
@@ -52,7 +52,7 @@ For example, if we send 10 packets and 5 report a TTL of 250 (5 hops) and 5 repo
 
 Alternatively we could present this data graphically as a histogram:
 
-![http://perfsonar-ps.googlecode.com/svn/wiki/OWAMPDataSummarization/ttl_histo_example.png](http://perfsonar-ps.googlecode.com/svn/wiki/OWAMPDataSummarization/ttl_histo_example.png)
+[[OWAMPDataSummarization/ttl_histo_example.png]]
 
 perfSONAR returns this as XML which would like the following:
 ```
